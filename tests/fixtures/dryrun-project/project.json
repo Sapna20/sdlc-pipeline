@@ -1,0 +1,7 @@
+{
+  "name": "dryrun-tasks",
+  "stack": "python (dry-run fixture only)",
+  "build_cmd": "python3 -m py_compile app/tasks.py",
+  "test_cmd": "python3 run_tests.py",
+  "test_reports_glob": "reports/TEST-*.xml"
+}

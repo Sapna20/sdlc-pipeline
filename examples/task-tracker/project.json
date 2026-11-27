@@ -1,0 +1,10 @@
+{
+  "name": "task-tracker",
+  "stack": "Java Spring Boot REST API (Maven)",
+  "base_package": "com.example.tasktracker",
+  "build_cmd": "mvn -q -DskipTests package",
+  "test_cmd": "mvn -q test",
+  "test_reports_glob": "target/surefire-reports/TEST-*.xml",
+  "build_timeout_s": 1200,
+  "test_timeout_s": 1800
+}

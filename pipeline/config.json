@@ -1,0 +1,13 @@
+{
+  "description": "Pipeline settings. Stage order is fixed in run.py; this file sets models, tools, limits and human checkpoints.",
+  "max_attempts_per_stage": 3,
+  "permission_mode": "acceptEdits",
+  "human_checkpoints": ["spec"],
+  "stages": {
+    "spec":   { "agent": null,        "model": "sonnet", "timeout_s": 900,  "tools": ["Read", "Write", "Glob", "Grep", "Skill"] },
+    "plan":   { "agent": null,        "model": "sonnet", "timeout_s": 900,  "tools": ["Read", "Write", "Glob", "Grep", "Skill"] },
+    "build":  { "agent": "developer", "timeout_s": 2700, "tools": ["Read", "Write", "Edit", "Glob", "Grep", "Bash", "Skill"] },
+    "test":   { "agent": "tester",    "timeout_s": 2700, "tools": ["Read", "Write", "Edit", "Glob", "Grep", "Bash", "Skill"] },
+    "review": { "agent": "reviewer",  "timeout_s": 1200, "tools": ["Read", "Glob", "Grep", "Write"] }
+  }
+}
