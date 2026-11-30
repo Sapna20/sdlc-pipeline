@@ -9,7 +9,7 @@ Write the acceptance criteria and baseline **before** each run, not after.
 - [ ] Every AC in the approved spec has a passing `ac<n>_` test
 - [ ] No Critical/High review findings left open
 
-**Baseline:** how long would this take you by hand? ______ hours
+**Baseline:** how long would this take you by hand? ___8hrs___ hours
 
 | Metric | Value |
 |---|---|
